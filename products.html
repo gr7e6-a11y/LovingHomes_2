@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر لوفينغ هومز | المنتجات</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Loving Homes</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="packages.html">الحزم</a></li>
+                <li><a href="products.html" class="active">المنتجات</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><button class="nav-accessibility-btn" onclick="toggleContrast()">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">منتجاتنا الحصرية لكلبك 🦴</h2>
+        
+        <div class="products-container">
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="images/treats.png" alt="مكافئات">
+                </div>
+                <h3>مكافآت صحية</h3>
+                <p>مجموعة من السناكات الطبيعية المتفق عليها مع أصحاب الكلاب لضمان تغذية سليمة.</p>
+                <div class="price">15 $</div>
+                <button class="btn" onclick="orderProduct('مكافئات صحية')">طلب المنتج</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="images/toys.png" alt="ألعاب">
+                </div>
+                <h3>ألعاب تفاعلية</h3>
+                <p>ألعاب ذكاء لتنشيط كلبك ذهنياً أثناء إقامته معنا في الفندق أو في البيت.</p>
+                <div class="price">30 $</div>
+                <button class="btn" onclick="orderProduct('ألعاب تفاعلية')">طلب المنتج</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="images/tools.png" alt="عناية">
+                </div>
+                <h3>أدوات العناية الفاخرة</h3>
+                <p>نفس الأدوات والزيوت العطرية التي نستخدمها في "منتجع الحلاقة" الخاص بنا.</p>
+                <div class="price">30 $</div>
+                <button class="btn" onclick="orderProduct('أدوات العناية')">طلب المنتج</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="customModal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>تمت الإضافة بنجاح! 🛍️</h3>
+            <p id="modalText"></p>
+            <button class="btn-close" onclick="closeModal()">إغلاق</button>
+        </div>
+    </div>
+
+    <script src="js/java.js"></script>
+</body>
+</html>
